@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Emely Almeida</title>
+
+  <style>
+    :root{
+      --bg:#e578b4;
+      --card:#d0799f;
+      --muted:#b70d70; 
+      --accent:#ff2f9d; 
+      --glass:rgb(195, 56, 135);
+      --radius:12px;
+      --gap:18px;
+      --max-width:1000px;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:Inter, system-ui;
+      margin:0;
+      background:linear-gradient(180deg,#f8b4e7 0%, #ff7fbc 100%);
+      color:#ffeaff;
+      -webkit-font-smoothing:antialiased
+    }
+    .container{max-width:var(--max-width); margin:40px auto; padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
+    .brand{display:flex;flex-direction:column}
+    .brand h1{margin:0;font-size:20px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-weight:bold}
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:0 6px 18px rgba(255, 0, 128, 0.25)
+    }
+
+    
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 320px;
+      gap:18px;
+      align-items:center
+    }
+    .hero-left h2{margin:0 0 8px 0;font-size:28px}
+    .hero-left p{margin:0;color:var(--muted)}
+    .btn{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:10px;
+      background:linear-gradient(90deg,var(--accent),#e83fa7);
+      color:white;
+      text-decoration:none;
+      font-weight:600
+    }
+
+    
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .skill{
+      background:var(--glass);
+      padding:8px 12px;
+      border-radius:999px;
+      color:white;
+      font-weight:600;
+      font-size:13px
+    }
+
+    
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:var(--gap);
+      margin-top:14px
+    }
+    .project{
+      padding:14px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.08), transparent);
+      border-radius:12px
+    }
+    .project h3{margin:0 0 8px 0;color:var(--accent)}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+    .tags{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{
+      font-size:12px;
+      padding:6px 8px;
+      background:rgba(255,255,255,0.12);
+      border-radius:8px;
+      color:white
+    }
+
+    
+    ul li::marker {
+      content: "💗 ";
+    }
+
+    footer{
+      margin-top:28px;
+      text-align:center;
+      color:white;
+      font-size:13px
+    }
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <h1>Emely Vitória Leão Almeida</h1>
+        <small style="color:var(--muted)">Desenvolvedora / Estudante / Portfólio</small>
+      </div>
+
+      <nav>
+        <a href="#about">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left card">
+        <h2>Olá — eu sou a Emely!</h2>
+        <p>Sou estudante e Desenvolvedora de Sistemas ^^.</p>
+
+        <div class="cta">
+          <a class="btn" href="#projects">Ver projetos</a>
+        </div>
+
+        <div style="margin-top:18px">
+          <strong style="color:rgb(188, 72, 159)">Skills principais</strong>
+          <div class="skills" id="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Python</span>
+            <span class="skill">BD</span>
+            <span class="skill">React</span>
+            <span class="skill">PHP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="color:var(--accent)">Resumo rápido</h3>
+        <p style="color:var(--muted);font-size:14px">
+          Estudante/Desenvolvedora com interesse em front-end e back-end. Trabalhos focados
+          em projetos pessoais e exercícios acadêmicos.
+        </p>
+
+        <div style="margin-top:12px">
+          <strong style="color:white">Contato</strong>
+          <p style="margin:6px 0 0 0;color:var(--muted);font-size:14px">email: emelyvlalmeida@gmail.com</p>
+          <p style="margin:6px 0 0 0;color:var(--muted);font-size:14px">linkedin: linkedin.com/in/emely-vitória-leão-almeida-6621332a8</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" style="margin-top:22px">
+      <div class="card">
+        <h2 style="margin:0;color:white">Projetos</h2>
+
+        <div class="projects-grid">
+
+          <article class="project" data-type="frontend">
+            <h3>Portfólio pessoal (este site)</h3>
+            <p>Site estático com HTML, CSS e JavaScript — foco em responsividade e organização.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+          </article>
+
+          <article class="project" data-type="fullstack">
+            <h3>ADMO — Agendamento de Doação de Sangue</h3>
+            <p>Aplicativo para agendamento de doação de sangue, com cadastro de doadores e horários.</p>
+            <div class="tags"><span class="tag">FlutterFlow</span><span class="tag">Firebase</span><span class="tag">UX</span></div>
+          </article>
+
+          <article class="project" data-type="backend">
+            <h3>MIAUDOTE</h3>
+            <p>Site para doar/adotar gatos.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          </article>
+
+          <article class="project" data-type="fullstack">
+            <h3>Chat em Python</h3>
+            <p>Chat simples entre dois terminais usando sockets em Python.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Sockets</span></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:22px">
+      <div class="card">
+        <h2 style="color:white">Sobre mim</h2>
+        <p style="color:var(--muted)">
+          Atualmente exploro Banco de Dados, UI/UX e Desenvolvimento Web. Tenho facilidade para aprender,
+          sou organizada e gosto de colaborar com outras pessoas.
+        </p>
+
+        <h3 style="margin-top:12px;color:white">Formação</h3>
+        <ul style="color:white;margin:6px 0 0 18px">
+          <li>Bacharelado em Ciência da Computação — UNIP Santos (2025–presente)</li>
+          <li>Ensino Médio Técnico em Desenvolvimento de Sistemas — ETEC Adolpho Berezin (2024)</li>
+        </ul>
+      </div>
+    </section>
+
+    
+    <section id="contact" style="margin-top:22px">
+      <div class="card">
+        <h2 style="color:white">Contato</h2>
+
+        <p style="color:var(--muted); margin-bottom:12px">
+          Entre em contato comigo pelos canais abaixo:
+        </p>
+
+        <p style="margin:6px 0; color:white;">
+          ✉️ <strong>Email:</strong> emelyvlalmeida@gmail.com
+        </p>
+
+        <p style="margin:6px 0; color:white;">
+          📱 <strong>Telefone:</strong> (13) 99202-1493
+        </p>
+
+        <p style="margin:6px 0; color:white;">
+          💼 <strong>LinkedIn:</strong> linkedin.com/in/emely-vitória-leão-almeida-6621332a8
+        </p>
+
+        <p style="margin:6px 0; color:white;">
+          🐱 <strong>GitHub:</strong> github.com/emelyalmeida
+        </p>
+
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> — Emely Almeida 💗</p>
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
