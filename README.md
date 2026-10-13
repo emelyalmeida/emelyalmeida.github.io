@@ -1,30 +1,18 @@
-# Portfólio — Emely Almeida 🌸
+# Portfólio — Emely Almeida
 
-Meu portfólio pessoal, feito em HTML e CSS, para apresentar um pouco da minha trajetória, minhas habilidades e projetos em desenvolvimento.
+Meu portfólio pessoal, onde reúno um pouco sobre mim, minha formação e alguns projetos que desenvolvi ou estou desenvolvendo.
 
-🌐 **Acesse o site:** https://emelyalmeida.github.io/
+**Site:** https://emelyalmeida.github.io/
 
-## ✨ Sobre o projeto
+## Sobre
+A página foi feita com HTML, CSS e JavaScript. Também aproveitei para experimentar uma identidade visual em tons de rosa e organizar as informações de um jeito simples.
 
-A página reúne uma apresentação pessoal, formação, tecnologias com as quais estudo e uma seleção de projetos. A identidade visual usa tons de rosa e elementos simples para manter o site com a minha personalidade.
+## Como executar localmente
+Clone o repositório e abra o arquivo `index.html` no navegador.
 
-## 🛠️ Tecnologias
+## Ideias para próximas versões
+- Revisar os links dos projetos e de contato.
+- Atualizar a lista de tecnologias conforme avanço nos estudos.
+- Melhorar a acessibilidade e a visualização no celular.
 
-- HTML5
-- CSS3
-- JavaScript
-
-## ▶️ Executar localmente
-
-1. Clone este repositório.
-2. Abra o arquivo `index.html` no navegador.
-
-## 📌 Próximas melhorias
-
-- Revisar os links de contato e projetos.
-- Manter as tecnologias listadas alinhadas ao que estou estudando e praticando.
-- Melhorar a acessibilidade e a experiência em dispositivos móveis.
-
----
-
-Feito por [Emely Almeida](https://github.com/emelyalmeida) 💗
+Desenvolvido por [Emely Almeida](https://github.com/emelyalmeida).
